@@ -5,20 +5,20 @@ import mapMobileTwo from '../assets/caseStudyMap/iphone-webmock2-map.png'
 import oldDesktopMap from '../assets/caseStudyMap/desktop-old-map.png'
 import oldMobileMap from '../assets/caseStudyMap/mobile-old-map.png'
 
-import templateHero from '../assets/caseStudyHomepageEditor/luna-hero.png'
-import editorTemplateSelection from '../assets/caseStudyHomepageEditor/editor-template-selection.png'
-import editorAddSection from '../assets/caseStudyHomepageEditor/editor-add-section.png'
-import editorConfigureSection from '../assets/caseStudyHomepageEditor/editor-configure-section.png'
-import editorLivePreview from '../assets/caseStudyHomepageEditor/editor-live-preview.png'
-import sectionHero from '../assets/caseStudyHomepageEditor/section-hero.png'
-import sectionServices from '../assets/caseStudyHomepageEditor/section-services.png'
-import sectionGallery from '../assets/caseStudyHomepageEditor/section-gallery.png'
-import sectionTestimonials from '../assets/caseStudyHomepageEditor/section-testimonials.png'
-import sectionAbout from '../assets/caseStudyHomepageEditor/section-about.png'
-import sectionFooter from '../assets/caseStudyHomepageEditor/section-footer.png'
-import brandModernClean from '../assets/caseStudyHomepageEditor/brand-modern-clean.png'
-import brandBespoke from '../assets/caseStudyHomepageEditor/brand-bespoke.png'
-import brandRustic from '../assets/caseStudyHomepageEditor/brand-rustic.png'
+// import templateHero from '../assets/caseStudyHomepageEditor/luna-hero.png'
+// import editorTemplateSelection from '../assets/caseStudyHomepageEditor/editor-template-selection.png'
+// import editorAddSection from '../assets/caseStudyHomepageEditor/editor-add-section.png'
+// import editorConfigureSection from '../assets/caseStudyHomepageEditor/editor-configure-section.png'
+// import editorLivePreview from '../assets/caseStudyHomepageEditor/editor-live-preview.png'
+// import sectionHero from '../assets/caseStudyHomepageEditor/section-hero.png'
+// import sectionServices from '../assets/caseStudyHomepageEditor/section-services.png'
+// import sectionGallery from '../assets/caseStudyHomepageEditor/section-gallery.png'
+// import sectionTestimonials from '../assets/caseStudyHomepageEditor/section-testimonials.png'
+// import sectionAbout from '../assets/caseStudyHomepageEditor/section-about.png'
+// import sectionFooter from '../assets/caseStudyHomepageEditor/section-footer.png'
+// import brandModernClean from '../assets/caseStudyHomepageEditor/brand-modern-clean.png'
+// import brandBespoke from '../assets/caseStudyHomepageEditor/brand-bespoke.png'
+// import brandRustic from '../assets/caseStudyHomepageEditor/brand-rustic.png'
 
 export type CaseStudySection = {
   kicker?: string
@@ -181,88 +181,88 @@ export const caseStudies: CaseStudy[] = [
       },
     ],
   },
-  {
-    slug: 'homepage-template-system',
-    eyebrow: '02',
-    title: 'Homepage Template System',
-    subtitle: 'A reusable system for building branded, responsive florist storefronts.',
-    description:
-      'A library of homepage templates and reusable sections that helps internal teams build polished, responsive websites for wedding florists.',
-    status: 'Design system',
-    featured: true,
-    accent: 'template',
-    heroImage: templateHero,
-    thumbnailImage: templateHero,
-    role: 'Product Design · Design Systems',
-    scope: 'Template system, editor flows, reusable sections, responsive design',
-    team: 'Product, design, engineering',
-    outcome:
-      'A reusable system that lets teams build distinct florist storefronts without a custom homepage for each business',
-    galleries: [
-      {
-        eyebrow: 'Website editor',
-        title: 'Designing the editor',
-        description: 'A configurable tool for building and managing homepage content.',
-        columns: 2,
-        plain: true,
-        framed: true,
-        items: [
-          { image: editorTemplateSelection, caption: '01 Template selection' },
-          { image: editorAddSection, caption: '02 Section selection' },
-          { image: editorConfigureSection, caption: '03 Section configuration' },
-          { image: editorLivePreview, caption: '04 Live preview' },
-        ],
-      },
-      {
-        eyebrow: 'The system',
-        title: 'A system of reusable sections',
-        description:
-          'Flexible, modular sections that can be combined and restyled across storefronts. Shown here as they appear on different florist sites.',
-        plain: true,
-        framed: true,
-        masonry: true,
-        items: [
-          { image: sectionHero, caption: 'Hero', column: 0 },
-          { image: sectionServices, caption: 'Services', column: 1 },
-          { image: sectionGallery, caption: 'Gallery', column: 0 },
-          { image: sectionTestimonials, caption: 'Testimonials', column: 1 },
-          { image: sectionAbout, caption: 'About', column: 1 },
-          { image: sectionFooter, caption: 'Footer', column: 0 },
-        ],
-      },
-      {
-        eyebrow: 'Storefronts',
-        title: 'One system. Different storefronts.',
-        description:
-          'The same underlying system adapts to each florist’s content and visual identity.',
-        plain: true,
-        items: [
-          { image: brandModernClean, caption: 'Modern & Minimal' },
-          { image: brandBespoke, caption: 'Elegant & Luxury' },
-          { image: brandRustic, caption: 'Warm & Organic' },
-        ],
-      },
-    ],
-    artifactsEyebrow: 'Outcome',
-    artifacts: [
-      {
-        label: '01',
-        title: 'Reusable system',
-        description: 'Shared sections and layouts replaced one-off homepage designs.',
-      },
-      {
-        label: '02',
-        title: 'Flexible customization',
-        description:
-          'Florists could adapt content and visual presentation within a consistent structure.',
-      },
-      {
-        label: '03',
-        title: 'Scalable templates',
-        description: 'A shared foundation could support different storefronts and content needs.',
-      },
-    ],
-  },
+  // {
+  //   slug: 'homepage-template-system',
+  //   eyebrow: '02',
+  //   title: 'Homepage Template System',
+  //   subtitle: 'A reusable system for building branded, responsive florist storefronts.',
+  //   description:
+  //     'A library of homepage templates and reusable sections that helps internal teams build polished, responsive websites for wedding florists.',
+  //   status: 'Design system',
+  //   featured: true,
+  //   accent: 'template',
+  //   heroImage: templateHero,
+  //   thumbnailImage: templateHero,
+  //   role: 'Product Design · Design Systems',
+  //   scope: 'Template system, editor flows, reusable sections, responsive design',
+  //   team: 'Product, design, engineering',
+  //   outcome:
+  //     'A reusable system that lets teams build distinct florist storefronts without a custom homepage for each business',
+  //   galleries: [
+  //     {
+  //       eyebrow: 'Website editor',
+  //       title: 'Designing the editor',
+  //       description: 'A configurable tool for building and managing homepage content.',
+  //       columns: 2,
+  //       plain: true,
+  //       framed: true,
+  //       items: [
+  //         { image: editorTemplateSelection, caption: '01 Template selection' },
+  //         { image: editorAddSection, caption: '02 Section selection' },
+  //         { image: editorConfigureSection, caption: '03 Section configuration' },
+  //         { image: editorLivePreview, caption: '04 Live preview' },
+  //       ],
+  //     },
+  //     {
+  //       eyebrow: 'The system',
+  //       title: 'A system of reusable sections',
+  //       description:
+  //         'Flexible, modular sections that can be combined and restyled across storefronts. Shown here as they appear on different florist sites.',
+  //       plain: true,
+  //       framed: true,
+  //       masonry: true,
+  //       items: [
+  //         { image: sectionHero, caption: 'Hero', column: 0 },
+  //         { image: sectionServices, caption: 'Services', column: 1 },
+  //         { image: sectionGallery, caption: 'Gallery', column: 0 },
+  //         { image: sectionTestimonials, caption: 'Testimonials', column: 1 },
+  //         { image: sectionAbout, caption: 'About', column: 1 },
+  //         { image: sectionFooter, caption: 'Footer', column: 0 },
+  //       ],
+  //     },
+  //     {
+  //       eyebrow: 'Storefronts',
+  //       title: 'One system. Different storefronts.',
+  //       description:
+  //         'The same underlying system adapts to each florist’s content and visual identity.',
+  //       plain: true,
+  //       items: [
+  //         { image: brandModernClean, caption: 'Modern & Minimal' },
+  //         { image: brandBespoke, caption: 'Elegant & Luxury' },
+  //         { image: brandRustic, caption: 'Warm & Organic' },
+  //       ],
+  //     },
+  //   ],
+  //   artifactsEyebrow: 'Outcome',
+  //   artifacts: [
+  //     {
+  //       label: '01',
+  //       title: 'Reusable system',
+  //       description: 'Shared sections and layouts replaced one-off homepage designs.',
+  //     },
+  //     {
+  //       label: '02',
+  //       title: 'Flexible customization',
+  //       description:
+  //         'Florists could adapt content and visual presentation within a consistent structure.',
+  //     },
+  //     {
+  //       label: '03',
+  //       title: 'Scalable templates',
+  //       description: 'A shared foundation could support different storefronts and content needs.',
+  //     },
+  //   ],
+  // },
   {
     slug: 'guest-experience-platform',
     eyebrow: 'Personal product',
